@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: sans-serif;
+            text-decoration: none;
+        }
+        body{
+            background-color: #0c9797;
+        }
+        h1{
+            color: white;
+            text-align: center;
+        }
+        button{
+            height: 90px;
+            width: 150px;
+            font-size: 19px;
+            background-color: #0c8286;
+            outline: none;
+            border: none;
+            color: white;
+        }
+        a{
+            color: white;
+        }
+        table{
+            margin-left: 38%;
+            margin-top: 100px;
+        }
+        </style>
+</head>
+<body>
+    <h1>5. I am a car that slide on a type of board.</h1>
+    <table>
+        <tr>
+            <td><button onclick="wrongAns(2)" id="w2">Cricket Ball</button></td>
+            <td><button onclick="wrongAns(1)" id="w1">Football</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="wrongAns(3)" id="w3">Ludo Pawns</button></td>
+            <td><button onclick="correctAns()" id="correct">Carrom Pawns</button></td>
+        </tr>
+    </table>
+    <div id="screen">
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
